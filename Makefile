@@ -1,6 +1,6 @@
-c: main.cpp
-	g++ -c main.cpp -o main.o
-run : main.o
-	g++ main.o -o main && ./main
+cmain: src/main.cpp
+	g++ -c src/main.cpp -o builds/main.o
+runmain : builds/main.o
+	g++ builds/main.o -o builds/main && .builds/main
 clean: main
-	rm main
+	rm builds/main.o builds/main
